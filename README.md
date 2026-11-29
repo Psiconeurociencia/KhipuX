@@ -180,11 +180,11 @@ y una **cuerda de cierre** que pesa casi la cuarta parte del bloque.
 |:-:|:-:|:-:|
 | **1.163** | **40** | **17** |
 
-<img src="imagenes-readme/img/mapa1.png" alt="Mapa mundial de quipus, vista 1" width="92%">
+<img src="imagenes-readme/img/mapa1.jpg" alt="Mapa mundial de quipus, vista 1" width="92%">
 
 <br><br>
 
-<img src="imagenes-readme/img/mapa2.png" alt="Mapa mundial de quipus, vista 2" width="92%">
+<img src="imagenes-readme/img/mapa2.jpg" alt="Mapa mundial de quipus, vista 2" width="92%">
 
 *👆 Museos que custodian quipus y sitios de origen, en el planeta Tierra.*
 
