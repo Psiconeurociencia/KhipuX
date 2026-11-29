@@ -271,7 +271,7 @@ Abre `index.html` con doble clic. *(El mapa y las letras necesitan internet.)*
 | 📊 | **Corpus Open Quipu** | Los datos oficiales del reto (licencia MIT) |
 | 📜 | [**Bases del hackatón**](https://hackatonquipu.com/bases) | Reglas, preguntas y modelo de Huánuco |
 | 📚 | **Libro de Dhavit Prem** | *Yupana Inka Tawa Pukllay* |
-| 🤖 | **Claude** (Anthropic) | Inteligencia artificial que nos ayudó a programar |
+| 🤖 | **Claude** (Anthropic) | Inteligencia artificial que nos ayudo en comprender y analizar nuestras dudas de mejor manera y asi poder presentar nuestro proyecto con una investigación mejorada |
 | 🌐 | **HTML, CSS y JavaScript** | Una sola página, sin servidor |
 
 ## 🤖 Declaración de uso de inteligencia artificial
@@ -331,7 +331,7 @@ Podemos explicar cualquier parte del proyecto con nuestras propias palabras.
 
 ## 📜 Licencia y créditos
 
-**Código y diseño:** licencia MIT (ver [`LICENSE`](LICENSE)) · © 2026 Yonathan Ciro Mendoza Castillo y Julia Graciela Sarcca Champi<br>
+**© 2026 Yonathan Ciro Mendoza Castillo y Julia Graciela Sarcca Champi<br>
 **Datos:** Open Khipu Repository v2.1.0 / Open Quipu (MIT) · [Zenodo](https://zenodo.org/records/18025748)<br>
 **Modelo etnohistórico de Huánuco:** Alejo Rojas, según las [bases del hackatón](https://hackatonquipu.com/bases)
 
