@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="img/portada.png" alt="KhipuX · Quipu Lab" width="100%">
+<img src="imagenes-readme/img/portada.png" alt="KhipuX · Quipu Lab" width="100%">
 
 # 🪢 KhipuX · Quipu Lab
 ## ¿Qué quipus se parecen a un registro inca de hace casi 500 años?
@@ -8,6 +8,8 @@
 **Hackatón Global del Quipu 2026 · Cusco, Perú · Pregunta 2**
 
 # [▶ ABRIR EL VERSE EN VIVO](https://khipux.vercel.app)
+
+*💡 Tip: usa `Ctrl + clic` en cualquier enlace para abrirlo en una pestaña nueva.*
 
 **[💻 GitHub](https://github.com/Psiconeurociencia/KhipuX)** ·
 **[🗄️ Zenodo](https://zenodo.org/records/18025748)** ·
@@ -49,7 +51,7 @@ Antes de que existiera el papel en los Andes, el Imperio Inca guardaba informaci
 | 🎨 **Colores** | El color de cada cuerda también guarda información. **No sabemos qué significa cada color, y no lo inventamos.** |
 
 <div align="center">
-<img src="img/que-es-un-quipu.png" alt="Un quipu en 60 segundos" width="90%">
+<img src="imagenes-readme/img/que-es-un-quipu.png" alt="Un quipu en 60 segundos" width="90%">
 
 *👆 En el VERSE puedes escribir un número y verlo convertido en cuerdas y nudos.*
 </div>
@@ -68,7 +70,7 @@ En **1549**, un documento colonial anotó lo que los pueblos de **Huánuco** dab
 > **La pregunta del reto:** de todos los quipus del mundo, **¿cuáles se parecen más a esa forma?** Y lo más importante: **¿por qué?**
 
 <div align="center">
-<img src="img/modelo-huanuco.png" alt="El modelo de Huánuco 1549" width="90%">
+<img src="imagenes-readme/img/modelo-huanuco.png" alt="El modelo de Huánuco 1549" width="90%">
 </div>
 
 Buscamos quipus con la misma "forma": **dos bloques parecidos**, cada uno con **dos grupos** y una **cuerda de cierre** que pesa casi la cuarta parte del bloque.
@@ -93,7 +95,7 @@ Buscamos quipus con la misma "forma": **dos bloques parecidos**, cada uno con **
 - Lo que más se parece es el **color** (100 %). Lo que menos, la **cuerda de cierre** (66 %).
 
 <div align="center">
-<img src="img/comparador.png" alt="Comparador: Huánuco frente a QU0342" width="90%">
+<img src="imagenes-readme/img/comparador.png" alt="Comparador: Huánuco frente a QU0342" width="90%">
 
 *👆 El quipu original de Huánuco (izquierda) frente al candidato (derecha), cuerda por cuerda.*
 </div>
@@ -106,9 +108,9 @@ Buscamos quipus con la misma "forma": **dos bloques parecidos**, cada uno con **
 <br>
 
 <div align="center">
-<img src="img/top5.png" alt="Los 5 quipus más parecidos" width="90%">
+<img src="imagenes-readme/img/top5.png" alt="Los 5 quipus más parecidos" width="90%">
 <br><br>
-<img src="img/tabla-opciones.png" alt="Todas las opciones evaluadas" width="90%">
+<img src="imagenes-readme/img/tabla-opciones.png" alt="Todas las opciones evaluadas" width="90%">
 </div>
 
 </details>
@@ -119,7 +121,7 @@ Buscamos quipus con la misma "forma": **dos bloques parecidos**, cada uno con **
 <br>
 
 <div align="center">
-<img src="img/mapa-mundial.png" alt="Mapa mundial de quipus" width="90%">
+<img src="imagenes-readme/img/mapa-mundial.png" alt="Mapa mundial de quipus" width="90%">
 
 *Museos que guardan quipus y sitios de origen: **1.163 quipus · 40 sedes · 17 países**.*
 </div>
@@ -250,10 +252,11 @@ Siguiendo las [bases del hackatón](https://hackatonquipu.com/bases):
 
 ```
 📦 KhipuX
- ┣ 📄 index.html     ← el proyecto completo (datos, código y diseño)
- ┣ 📁 img/           ← imágenes de este README
- ┣ 📄 LICENSE        ← licencia del código
- ┗ 📄 README.md      ← esta guía
+ ┣ 📄 index.html          ← el proyecto completo (datos, código y diseño)
+ ┣ 📁 imagenes-readme/    ← imágenes de este README
+ ┃   ┗ 📁 img/
+ ┣ 📄 LICENSE             ← licencia del código
+ ┗ 📄 README.md           ← esta guía
 ```
 
 ## 📜 Licencia y créditos
