@@ -1,17 +1,16 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=KhipuX&fontSize=80&fontColor=ffffff&animation=fadeIn&desc=Quipu%20Lab%20%C2%B7%20Descifrando%20el%20Quipu&descSize=24&descAlignY=68" width="100%" alt="KhipuX · Quipu Lab">
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0a06,40:9b2c1f,75:d9653b,100:e0a040&height=260&section=header&text=KhipuX&fontSize=88&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=QUIPU%20LAB%20%C2%B7%20DESCIFRANDO%20EL%20QUIPU&descSize=20&descAlignY=62" width="100%" alt="KhipuX · Quipu Lab">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=E0A040&center=true&vCenter=true&width=700&height=40&lines=Que+quipus+se+parecen+a+un+registro+inca+de+1549%3F;587+quipus+comparados+con+el+modelo+de+Huanuco;Cuerdas+%2B+nudos+%2B+colores+%3D+datos;Hackaton+Global+del+Quipu+2026+%C2%B7+Cusco" alt="Texto animado">
-
-<br>
-
-**🏆 Hackatón Global del Quipu 2026 · Cusco, Perú · Pregunta 2**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=E0A040&center=true&vCenter=true&width=760&height=44&lines=%F0%9F%AA%A2+587+quipus+comparados+con+un+registro+inca+de+1549;%F0%9F%A7%B5+Cuerdas+%2B+nudos+%2B+colores+%3D+DATOS;%F0%9F%8C%8D+1.163+quipus+ubicados+en+el+mapa+mundial;%F0%9F%8E%B2+120+pruebas+de+casualidad+con+resultado+honesto;%F0%9F%8F%86+Hackat%C3%B3n+Global+del+Quipu+2026+%C2%B7+Cusco" alt="Texto animado">
 
 <br>
 
-<a href="https://khipux.vercel.app"><img src="https://img.shields.io/badge/▶_ABRIR_EL_VERSE_EN_VIVO-khipux.vercel.app-d9653b?style=for-the-badge&logo=vercel&logoColor=white" alt="Abrir el VERSE"></a>
+**🏆 Hackatón Global del Quipu 2026 · Cusco, Perú 🇵🇪 · Pregunta 2**
+
+<br>
+
+<a href="https://khipux.vercel.app"><img src="https://img.shields.io/badge/▶_ABRIR_EL_VERSE_EN_VIVO-khipux.vercel.app-d9653b?style=for-the-badge&logo=vercel&logoColor=white" alt="Abrir el VERSE" height="46"></a>
 
 <a href="https://github.com/Psiconeurociencia/KhipuX"><img src="https://img.shields.io/badge/GitHub-KhipuX-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://zenodo.org/records/18025748"><img src="https://img.shields.io/badge/Datos-Zenodo-4f8a8b?style=for-the-badge&logo=zenodo&logoColor=white" alt="Zenodo"></a>
@@ -24,7 +23,7 @@
 
 <br>
 
-> 💡 **Tip:** mantén presionada la tecla **`Ctrl`** y haz clic en cualquier enlace para abrirlo en una **pestaña nueva**.
+> 💡 **Tip:** mantén presionada **`Ctrl`** y haz clic en cualquier enlace para abrirlo en una **pestaña nueva**.
 
 <br>
 
@@ -32,13 +31,26 @@
 **[🧵 ¿Qué es un quipu?](#-qué-es-un-quipu)** &nbsp;•&nbsp;
 **[🎯 El reto](#-el-reto-en-palabras-simples)** &nbsp;•&nbsp;
 **[🏆 Resultado](#-el-resultado)** &nbsp;•&nbsp;
+**[🌍 Mapa](#-extra-mapa-mundial-de-todos-los-quipus)** &nbsp;•&nbsp;
+**[🎲 Casualidad](#-es-casualidad)** &nbsp;•&nbsp;
 **[🧪 Método](#-cómo-lo-hicimos)** &nbsp;•&nbsp;
-**[🚀 Úsalo](#-pruébalo-tú-mismo)** &nbsp;•&nbsp;
 **[👥 Equipo](#-equipo)**
 
 </div>
 
 <br>
+
+---
+
+<div align="center">
+
+## ⚡ El proyecto en 10 segundos
+
+| 🧶 Quipus comparados | ✅ Puntuables | 🪢 Cuerdas analizadas | 🥇 Mejor parecido | 🌍 Quipus en el mapa |
+|:-:|:-:|:-:|:-:|:-:|
+| **587** | **121** | **37.526** | **83 %** | **1.163** |
+
+</div>
 
 ---
 
@@ -106,10 +118,6 @@ y una **cuerda de cierre** que pesa casi la cuarta parte del bloque.
 
 ## 🏆 El resultado
 
-| 🧶 Quipus comparados | ✅ Se pudieron puntuar | 🪢 Cuerdas analizadas | 🤝 Compatibles |
-|:-:|:-:|:-:|:-:|
-| **587** | **121** | **37.526** | **4** |
-
 ### 🥇 El más parecido: **QU0342 (UR118)**
 
 | 📊 Parecido | 📍 Procedencia | 🏛️ Museo | 🎨 Lo que más se parece |
@@ -138,15 +146,71 @@ y una **cuerda de cierre** que pesa casi la cuarta parte del bloque.
 </details>
 
 <details>
-<summary><b>🌍 Pulsa aquí para ver el mapa mundial de quipus</b></summary>
+<summary><b>🔬 Pulsa aquí para ver más detalles del puntaje</b></summary>
 
 <br>
 
-<img src="imagenes-readme/img/mapa-mundial.png" alt="Mapa mundial de quipus" width="90%">
+<img src="imagenes-readme/img/puntaje-similitud.png" alt="Desglose del puntaje de similitud" width="90%">
 
-*Museos y sitios de origen: **1.163 quipus · 40 sedes · 17 países**.*
+<br><br>
+
+<img src="imagenes-readme/img/archivos-yupana.png" alt="Lo que aportan los archivos" width="90%">
+
+<br><br>
+
+<img src="imagenes-readme/img/yupana-bloques.png" alt="Bloques escritos en la yupana" width="90%">
+
+<br><br>
+
+<img src="imagenes-readme/img/glosario.png" alt="Glosario" width="90%">
 
 </details>
+
+</div>
+
+---
+
+<div align="center">
+
+## 🌍 Extra: mapa mundial de TODOS los quipus
+
+### ✨ Además del análisis, construimos un **mapa interactivo** con la **ubicación exacta** de los quipus del planeta.
+
+| 🧶 Quipus | 🏛️ Sedes | 🚩 Países |
+|:-:|:-:|:-:|
+| **1.163** | **40** | **17** |
+
+<img src="imagenes-readme/img/mapa1.png" alt="Mapa mundial de quipus, vista 1" width="92%">
+
+<br><br>
+
+<img src="imagenes-readme/img/mapa2.png" alt="Mapa mundial de quipus, vista 2" width="92%">
+
+*👆 Museos que custodian quipus y sitios de origen, en el planeta Tierra.*
+
+> 👉 **Explóralo en vivo:** abre el [**VERSE**](https://khipux.vercel.app) y pulsa **🌐 Mapa mundial** al inicio de la página.<br>
+> Allí puedes cambiar entre **Satélite** y **Relieve**, ver **Museos**, **Procedencia** y **Arcos de origen**.
+
+</div>
+
+---
+
+<div align="center">
+
+## 🎲 ¿Es casualidad?
+
+Para saberlo, **barajamos 120 veces el orden de los grupos** de cada quipu y repetimos la búsqueda.<br>
+Si el orden real no importara, los quipus reales puntuarían igual que los barajados.
+
+<img src="imagenes-readme/img/casualidad.png" alt="Prueba de casualidad con 120 barajadas" width="90%">
+
+| 📊 Resultado | Valor |
+|:-:|:-:|
+| **p** | **0,116** |
+| Lo que se pide | menos de 0,05 |
+| Conclusión | **No alcanza** |
+
+> 🧭 **Lo decimos con honestidad:** los 5 quipus son **pistas para arqueólogos, no una prueba.**
 
 </div>
 
@@ -197,7 +261,7 @@ La yupana y el quipu son objetos distintos: solo comparamos cómo escriben núme
 
 ### 👇 Opción 1 · Abrir el VERSE en línea (la más fácil)
 
-<a href="https://khipux.vercel.app"><img src="https://img.shields.io/badge/▶_khipux.vercel.app-ABRIR_AHORA-d9653b?style=for-the-badge&logo=vercel&logoColor=white" alt="Abrir ahora" height="48"></a>
+<a href="https://khipux.vercel.app"><img src="https://img.shields.io/badge/▶_khipux.vercel.app-ABRIR_AHORA-d9653b?style=for-the-badge&logo=vercel&logoColor=white" alt="Abrir ahora" height="50"></a>
 
 No necesitas instalar nada. La página tiene **7 pasos**:
 
@@ -311,6 +375,6 @@ Podemos explicar cualquier parte del proyecto con nuestras propias palabras.
 
 ⭐ *Si te gustó, regálanos una estrella arriba a la derecha* ⭐
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e0a040,50:d9653b,100:0f0a06&height=130&section=footer" width="100%" alt="">
 
 </div>
