@@ -145,26 +145,7 @@ y una **cuerda de cierre** que pesa casi la cuarta parte del bloque.
 
 </details>
 
-<details>
-<summary><b>🔬 Pulsa aquí para ver más detalles del puntaje</b></summary>
 
-<br>
-
-<img src="imagenes-readme/img/puntaje-similitud.png" alt="Desglose del puntaje de similitud" width="90%">
-
-<br><br>
-
-<img src="imagenes-readme/img/archivos-yupana.png" alt="Lo que aportan los archivos" width="90%">
-
-<br><br>
-
-<img src="imagenes-readme/img/yupana-bloques.png" alt="Bloques escritos en la yupana" width="90%">
-
-<br><br>
-
-<img src="imagenes-readme/img/glosario.png" alt="Glosario" width="90%">
-
-</details>
 
 </div>
 
@@ -202,7 +183,7 @@ y una **cuerda de cierre** que pesa casi la cuarta parte del bloque.
 Para saberlo, **barajamos 120 veces el orden de los grupos** de cada quipu y repetimos la búsqueda.<br>
 Si el orden real no importara, los quipus reales puntuarían igual que los barajados.
 
-<img src="imagenes-readme/img/casualidad.png" alt="Prueba de casualidad con 120 barajadas" width="90%">
+
 
 | 📊 Resultado | Valor |
 |:-:|:-:|
@@ -348,14 +329,7 @@ Podemos explicar cualquier parte del proyecto con nuestras propias palabras.
 
 ## 📁 Contenido del repositorio
 
-```
-📦 KhipuX
- ┣ 📄 index.html          ← el proyecto completo (datos, código y diseño)
- ┣ 📁 imagenes-readme/    ← imágenes de este README
- ┃   ┗ 📁 img/
- ┣ 📄 LICENSE             ← licencia del código
- ┗ 📄 README.md           ← esta guía
-```
+
 
 ## 📜 Licencia y créditos
 
