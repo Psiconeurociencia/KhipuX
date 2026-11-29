@@ -271,7 +271,7 @@ Abre `index.html` con doble clic. *(El mapa y las letras necesitan internet.)*
 | 📊 | **Corpus Open Quipu** | Los datos oficiales del reto (licencia MIT) |
 | 📜 | [**Bases del hackatón**](https://hackatonquipu.com/bases) | Reglas, preguntas y modelo de Huánuco |
 | 📚 | **Libro de Dhavit Prem** | *Yupana Inka Tawa Pukllay* |
-| 🤖 | **Claude** (Anthropic) | Inteligencia artificial que nos ayudo en comprender y analizar nuestras dudas de mejor manera y asi poder presentar nuestro proyecto con una investigación mejorada |
+| 🤖 | **Claude** (Anthropic) | Usamos inteligencia artificial, Claude, como compañera de trabajo. Nos ayudó a resolver nuestras dudas y a entender mejor los datos, y así pudimos presentar una investigación más sólida. Además, trabajamos con un agente especializado en desarrollo web, que nos ayudó a crear la página donde se visualiza el proyecto. Siempre trabajamos de la mano con ella: nosotros planteábamos las preguntas y tomábamos las decisiones, y la IA nos apoyaba a avanzar. |
 | 🌐 | **HTML, CSS y JavaScript** | Una sola página, sin servidor |
 
 ## 🤖 Declaración de uso de inteligencia artificial
