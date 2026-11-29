@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0a06,40:9b2c1f,75:d9653b,100:e0a040&height=260&section=header&text=Khipus&fontSize=88&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=PROYECTO%20INTI%20%C2%B7%20DESCIFRANDO%20EL%20QUIPU&descSize=20&descAlignY=62" width="100%" alt="KhipuX · Quipu Lab">
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0a06,40:9b2c1f,75:d9653b,100:e0a040&height=260&section=header&text=QUIPUS&fontSize=88&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=PROYECTO%20INTI%20%C2%B7%20DESCIFRANDO%20EL%20QUIPU&descSize=20&descAlignY=62" width="100%" alt="KhipuX · Quipu Lab">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=E0A040&center=true&vCenter=true&width=760&height=44&lines=%F0%9F%AA%A2+587+quipus+comparados+con+un+registro+inca+de+1549;%F0%9F%A7%B5+Cuerdas+%2B+nudos+%2B+colores+%3D+DATOS;%F0%9F%8C%8D+1.163+quipus+ubicados+en+el+mapa+mundial;%F0%9F%8E%B2+120+pruebas+de+casualidad+con+resultado+honesto;%F0%9F%8F%86+Hackat%C3%B3n+Global+del+Quipu+2026+%C2%B7+Cusco" alt="Texto animado">
 
@@ -128,9 +128,7 @@ y una **cuerda de cierre** que pesa casi la cuarta parte del bloque.
 
 *👆 El quipu original de Huánuco (izquierda) frente al candidato (derecha), cuerda por cuerda.*
 
-> ⚠️ **Ojo:** el lugar de origen **NO** cuenta en el puntaje.<br>
-> QU0342 subió al primer puesto solo por sus **cuerdas, nudos y colores**.<br>
-> Que un quipu de la costa se parezca a uno de la sierra es **una pista para investigar, no una prueba**.
+
 
 <details>
 <summary><b>🥈 Pulsa aquí para ver el Top 5 y la tabla completa</b></summary>
